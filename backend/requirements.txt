@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+firebase-admin
+numpy
+pandas
+scikit-learn
+geopy
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
